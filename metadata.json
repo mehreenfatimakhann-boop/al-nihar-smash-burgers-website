@@ -1,0 +1,6 @@
+{
+  "name": "Al Nihar — Smash Burgers & London Chocolate Strawberries",
+  "description": "Al Nihar in Okhla Head, New Delhi: juicy American-style smashed burgers, loaded fries, and viral London-inspired chocolate strawberry cups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
